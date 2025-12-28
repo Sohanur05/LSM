@@ -44,6 +44,9 @@
 ### Secure Login
 ![Login Screen](./screenshots/login.png)
 
+### Student Dashboard
+![Dashboard](./screenshots/dashboard.png)
+
 ## 🏗️ Setup Instructions
 
 ### Prerequisites
